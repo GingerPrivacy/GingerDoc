@@ -1,0 +1,30 @@
+---
+import Banner from '@astrojs/starlight/components/Banner.astro'
+import { copyForLanguage } from '../localization'
+
+const { lang } = Astro.locals.starlightRoute
+const { shutdown } = copyForLanguage(lang)
+const guide = lang === 'hu'
+  ? 'https://medium.com/@molnardavid84/bez%C3%A1r-a-ginger-wallet-mi-lesz-a-bitcoinommal-6f6653ed7830'
+  : 'https://medium.com/@molnardavid84/ginger-wallet-is-shutting-down-what-happens-to-my-bitcoin-0de42c5d832b'
+---
+
+<aside class="shutdown" data-pagefind-ignore>
+  <strong>{shutdown.title}</strong>
+  {shutdown.details}
+  <a href={guide}>{shutdown.guide}</a>
+</aside>
+<Banner />
+
+<style>
+  .shutdown {
+    background: var(--sl-color-orange-low);
+    color: var(--sl-color-orange-high);
+    padding: 1rem var(--sl-content-pad-x);
+    text-align: center;
+    text-wrap: pretty;
+    font-size: var(--sl-text-sm);
+  }
+  strong { display: block; }
+  a { color: inherit; text-decoration: underline; }
+</style>

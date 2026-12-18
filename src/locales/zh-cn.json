@@ -2,6 +2,11 @@
   "label": "简体中文",
   "lang": "zh-CN",
   "title": "GingerWallet 文档",
+  "shutdown": {
+    "title": "Ginger Wallet 即将停止服务",
+    "details": "CoinJoin 协调器将于 2027 年 1 月 7 日停止运行，钱包同步服务将于 2027 年 1 月 28 日停止。请立即检查备份，尤其是启用了 Ginger 双重验证（2FA）的用户。打开受保护的钱包文件需要 2FA 服务。",
+    "guide": "如何切换钱包"
+  },
   "header": {
     "Getting Started": "入门",
     "Why Ginger?": "为什么选择 Ginger？",

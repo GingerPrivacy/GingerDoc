@@ -2,6 +2,11 @@
   "label": "Français",
   "lang": "fr",
   "title": "Documentation GingerWallet",
+  "shutdown": {
+    "title": "Ginger Wallet cesse ses activités",
+    "details": "Le coordinateur CoinJoin s’arrêtera le 7 janvier 2027 et la synchronisation des portefeuilles le 28 janvier 2027. Vérifiez votre sauvegarde dès maintenant, surtout si vous utilisez la 2FA de Ginger. Le service 2FA est nécessaire pour ouvrir les fichiers de portefeuille protégés.",
+    "guide": "Comment changer de portefeuille"
+  },
   "header": {
     "Getting Started": "Premiers pas",
     "Why Ginger?": "Pourquoi Ginger ?",
