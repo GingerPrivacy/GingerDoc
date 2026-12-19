@@ -2,6 +2,11 @@
   "label": "Português (Portugal)",
   "lang": "pt-PT",
   "title": "Documentação do GingerWallet",
+  "shutdown": {
+    "title": "A Ginger Wallet vai encerrar",
+    "details": "O coordenador CoinJoin será desligado a 7 de janeiro de 2027 e a sincronização das carteiras terminará a 28 de janeiro de 2027. Verifique já a cópia de segurança, sobretudo se usa a 2FA da Ginger. O serviço 2FA é necessário para abrir os ficheiros protegidos da carteira.",
+    "guide": "Como mudar de carteira"
+  },
   "header": {
     "Getting Started": "Primeiros passos",
     "Why Ginger?": "Porquê o Ginger?",

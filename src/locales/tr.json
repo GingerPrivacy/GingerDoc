@@ -2,6 +2,11 @@
   "label": "Türkçe",
   "lang": "tr",
   "title": "GingerWallet belgeleri",
+  "shutdown": {
+    "title": "Ginger Wallet kapanıyor",
+    "details": "CoinJoin koordinatörü 7 Ocak 2027’de kapanacak. Cüzdan eşitlemesi 28 Ocak 2027’de sona erecek. Özellikle Ginger 2FA kullanıyorsanız yedeğinizi hemen kontrol edin. Korumalı cüzdan dosyalarını açmak için 2FA hizmeti gerekir.",
+    "guide": "Başka bir cüzdana nasıl geçilir?"
+  },
   "header": {
     "Getting Started": "Başlangıç",
     "Why Ginger?": "Neden Ginger?",

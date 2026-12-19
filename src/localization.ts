@@ -2,6 +2,7 @@ interface LocaleCopy {
   label: string
   lang: string
   title: string
+  shutdown: { title: string; details: string; guide: string }
   header: Record<string, string>
   sidebar: Record<string, string>
   search: {
